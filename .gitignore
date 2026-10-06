@@ -2,7 +2,6 @@
 node_modules/
 
 # Environment variables
-.env
 
 # Logs
 logs/
@@ -13,7 +12,6 @@ logs/
 Thumbs.db
 
 # VS Code
-.vscode/
 
 # Build folders
 dist/
@@ -21,3 +19,4 @@ build/
 
 # Coverage
 coverage/
+config.bat
